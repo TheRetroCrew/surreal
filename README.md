@@ -20,6 +20,10 @@ as you watch.
 | ![](pictures/portal.png) | ![](pictures/lens.png) | ![](pictures/newyear.png) |
 | A hole into another world | A lens that turns flowers into text | 1977-2027 |
 
+## Watch it
+
+[`Watch the video on youtube`](https://youtu.be/PfcWDAzCuWc)
+
 ## Run it
 
 The disk is [`SURREAL.dsk`](SURREAL.dsk), a 140K Apple II 5 1/4" floppy disk image in DOS order. It starts by itself.
@@ -43,9 +47,10 @@ Any key skips to the next part. At the end it starts again.
 | IIe or //c with 128K | 80-column colours, double hi-res pictures, waves of text |
 | a Mockingboard, any slot | three voices, echo and drums, in stereo |
 | no sound card | one voice from the speaker, played by the drawing loops |
-
+ 
 ## How is that possible?
 
+- **Claude** - Still took a lot of work on my part, but Claude did the heaving lifting.
 - **Racing the beam.** The Apple II has no way to tell a program where the screen is being drawn. But reading
   one address returns the byte the video circuit is fetching at that moment. SURREAL hides position codes in
   screen memory that is never seen, reads them back, and then knows the place to the cycle. It switches
