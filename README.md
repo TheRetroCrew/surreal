@@ -6,9 +6,10 @@
 
 One floppy. One 6502 at 1 MHz. No sprites, no blitter, no palette, no mercy.
 
-SURREAL is a tribute to Future Crew's *Unreal* (1992) and to the machine many of us learned on. For seven
-and a half minutes it does things an Apple II was never meant to do: textured 3D, a flight through a
-valley, shapes cut out of the picture while the beam is drawing it. What moves is computed as you watch.
+SURREAL is my tribute to Future Crew's *Unreal* (1992) and to the Apple ][+, Apple //e, and the Apple //c.
+For seven and a half minutes it does things an Apple II was never meant to do: multi-track audio, textured 3D,
+a flight through a valley, shapes cut out of the picture while the beam is drawing it. What moves is computed
+as you watch.
 
 | | | |
 |:--:|:--:|:--:|
